@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="Lab6.csproj" />
+  <Project Path="Lab6.Tests/Lab6.Tests.csproj" />
+</Solution>
+
+

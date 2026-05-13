@@ -1,0 +1,13 @@
+**/bin
+**/obj
+**/node_modules
+**/.vs
+**/.git
+**/.env
+**/logs
+**/secrets.json
+*.user
+*.suo
+*.tmp
+*.log
+README.md

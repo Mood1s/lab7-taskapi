@@ -1,0 +1,8 @@
+﻿@Lab6_HostAddress = http://localhost:5156
+
+GET {{Lab6_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+
